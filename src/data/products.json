@@ -1,0 +1,233 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Potato Chips",
+    "category": "Snacks",
+    "price": 1.50,
+    "rating": 4.3,
+    "inStock": true,
+    "brand": "Lay's",
+    "description": "Crispy, thinly sliced potato chips with just the right amount of salt. A timeless snack favorite.",
+    "image": "/images/1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Cheddar Cheese Crackers",
+    "category": "Snacks",
+    "price": 1.75,
+    "rating": 4.1,
+    "inStock": true,
+    "brand": "Cheez-It",
+    "description": "Baked crackers made with 100% real cheese. Perfectly crunchy and full of flavor.",
+    "image": "/images/2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Salted Pretzels",
+    "category": "Snacks",
+    "price": 1.25,
+    "rating": 3.9,
+    "inStock": true,
+    "brand": "Snyder's",
+    "description": "Traditional hard pretzels with a satisfying crunch and classic salt flavor.",
+    "image": "/images/3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Nacho Tortilla Chips",
+    "category": "Snacks",
+    "price": 1.50,
+    "rating": 4.5,
+    "inStock": true,
+    "brand": "Doritos",
+    "description": "Bold nacho cheese flavored tortilla chips. Intensely cheesy and always a crowd pleaser.",
+    "image": "/images/4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Butter Popcorn",
+    "category": "Snacks",
+    "price": 2.00,
+    "rating": 4.2,
+    "inStock": false,
+    "brand": "Orville",
+    "description": "Light and fluffy microwave popcorn with rich, buttery taste.",
+    "image": "/images/5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Cola Classic",
+    "category": "Beverages",
+    "price": 1.75,
+    "rating": 4.4,
+    "inStock": true,
+    "brand": "Coca-Cola",
+    "description": "The original refreshing cola with its iconic taste. Served ice cold for the best experience.",
+    "image": "/images/6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Sparkling Water Lime",
+    "category": "Beverages",
+    "price": 1.50,
+    "rating": 4.6,
+    "inStock": true,
+    "brand": "LaCroix",
+    "description": "Naturally essenced sparkling water with a hint of lime. Zero calories, zero sweeteners.",
+    "image": "/images/7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Orange Juice",
+    "category": "Beverages",
+    "price": 2.50,
+    "rating": 4.3,
+    "inStock": true,
+    "brand": "Tropicana",
+    "description": "100% pure squeezed orange juice. No added sugar, just pure citrus goodness.",
+    "image": "/images/8.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Energy Drink Original",
+    "category": "Beverages",
+    "price": 2.99,
+    "rating": 3.8,
+    "inStock": true,
+    "brand": "Red Bull",
+    "description": "Energizing beverage with caffeine and B-vitamins to keep you going through the day.",
+    "image": "/images/9.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Iced Green Tea",
+    "category": "Beverages",
+    "price": 1.99,
+    "rating": 4.1,
+    "inStock": false,
+    "brand": "AriZona",
+    "description": "Refreshing green tea brewed with ginseng and honey. Lightly sweetened and smooth.",
+    "image": "/images/10.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Milk Chocolate Bar",
+    "category": "Candy",
+    "price": 1.50,
+    "rating": 4.7,
+    "inStock": true,
+    "brand": "Hershey's",
+    "description": "Smooth, creamy milk chocolate in a classic bar form. A sweet treat for any time.",
+    "image": "/images/11.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Peanut Butter Cups",
+    "category": "Candy",
+    "price": 1.75,
+    "rating": 4.8,
+    "inStock": true,
+    "brand": "Reese's",
+    "description": "The perfect combination of chocolate and peanut butter in a cup-shaped candy.",
+    "image": "/images/12.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Sour Gummy Bears",
+    "category": "Candy",
+    "price": 1.99,
+    "rating": 4.2,
+    "inStock": true,
+    "brand": "Haribo",
+    "description": "Tangy, sour-coated gummy bears in assorted fruit flavors. Chewy and fun to eat.",
+    "image": "/images/13.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Mint Chewing Gum",
+    "category": "Candy",
+    "price": 1.25,
+    "rating": 4.0,
+    "inStock": false,
+    "brand": "Extra",
+    "description": "Sugar-free peppermint gum with long-lasting flavor. Freshens breath on the go.",
+    "image": "/images/14.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Mixed Nuts Pack",
+    "category": "Healthy",
+    "price": 2.50,
+    "rating": 4.5,
+    "inStock": true,
+    "brand": "Planters",
+    "description": "A hearty mix of peanuts, almonds, cashews, and pecans. Lightly salted for great taste.",
+    "image": "/images/15.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Granola Bar Oats & Honey",
+    "category": "Healthy",
+    "price": 1.75,
+    "rating": 4.3,
+    "inStock": true,
+    "brand": "Nature Valley",
+    "description": "Crunchy granola bar made with whole grain oats and a touch of honey.",
+    "image": "/images/16.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Dried Fruit Mix",
+    "category": "Healthy",
+    "price": 2.25,
+    "rating": 4.1,
+    "inStock": true,
+    "brand": "Sun-Maid",
+    "description": "A blend of raisins, cranberries, apricots, and cherries. Naturally sweet and nutritious.",
+    "image": "/images/17.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Protein Bar Chocolate",
+    "category": "Healthy",
+    "price": 2.99,
+    "rating": 4.4,
+    "inStock": false,
+    "brand": "KIND",
+    "description": "Gluten-free protein bar with dark chocolate, nuts, and 12g of protein per serving.",
+    "image": "/images/18.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Turkey & Swiss Sandwich",
+    "category": "Fresh",
+    "price": 4.99,
+    "rating": 4.0,
+    "inStock": true,
+    "brand": "FreshBite",
+    "description": "Deli-style turkey and Swiss cheese on whole wheat bread with lettuce and mayo.",
+    "image": "/images/19.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Apple Slices with Caramel",
+    "category": "Fresh",
+    "price": 2.99,
+    "rating": 4.6,
+    "inStock": true,
+    "brand": "FreshBite",
+    "description": "Crisp apple slices paired with a creamy caramel dipping sauce. A healthy sweet snack.",
+    "image": "/images/20.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Greek Yogurt Cup",
+    "category": "Fresh",
+    "price": 2.50,
+    "rating": 4.3,
+    "inStock": false,
+    "brand": "Chobani",
+    "description": "Thick, creamy Greek yogurt with live cultures. High in protein, low in fat.",
+    "image": "/images/21.jpg"
+  }
+]

@@ -8,13 +8,16 @@ import { StockFilter } from './components/StockFilter';
 import { SortControl } from './components/SortControl';
 import { ProductCard } from './components/ProductCard';
 import { ProductDetail } from './components/ProductDetail';
+import { AddProductForm } from './components/AddProductForm';
 import { LoadingSpinner } from './components/LoadingSpinner';
 import { EmptyState } from './components/EmptyState';
 import './App.css';
 
-const allProducts: Product[] = productsData as Product[];
+const initialProducts: Product[] = productsData as Product[];
 
-const categories = Array.from(new Set(allProducts.map((p) => p.category))).sort();
+// BUG: categories are derived from the initial static list, not the live products state,
+// so any product added with a brand-new category won't appear in the filter dropdown
+const categories = Array.from(new Set(initialProducts.map((p) => p.category))).sort();
 
 function readUrlParams() {
   const params = new URLSearchParams(window.location.search);
@@ -51,12 +54,21 @@ function App() {
 function Dashboard({ user, onLogout }: { user: string; onLogout: () => void }) {
   const initial = readUrlParams();
 
+  const [products, setProducts] = useState<Product[]>(initialProducts);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState(initial.search);
   const [category, setCategory] = useState(initial.category);
   const [inStockOnly, setInStockOnly] = useState(initial.inStockOnly);
   const [sort, setSort] = useState<SortOption>(initial.sort);
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
+  const [showAddForm, setShowAddForm] = useState(false);
+
+  const nextProductId = useMemo(() => Math.max(...products.map((p) => p.id)) + 1, [products]);
+
+  const handleAddProduct = useCallback((product: Product) => {
+    setProducts((prev) => [...prev, product]);
+    setShowAddForm(false);
+  }, []);
 
   useEffect(() => {
     const timer = setTimeout(() => setLoading(false), 600);
@@ -75,7 +87,7 @@ function Dashboard({ user, onLogout }: { user: string; onLogout: () => void }) {
   }, []);
 
   const filteredProducts = useMemo(() => {
-    let result = allProducts;
+    let result = products;
 
     if (search) {
       const term = search.toLowerCase();
@@ -112,7 +124,7 @@ function Dashboard({ user, onLogout }: { user: string; onLogout: () => void }) {
     }
 
     return result;
-  }, [search, category, inStockOnly, sort]);
+  }, [products, search, category, inStockOnly, sort]);
 
   const hasActiveFilters = search !== '' || category !== 'all' || inStockOnly || sort !== 'default';
 
@@ -134,6 +146,15 @@ function Dashboard({ user, onLogout }: { user: string; onLogout: () => void }) {
       </header>
 
       <main>
+        <div className="actions-bar">
+          <button
+            className="add-product-btn"
+            data-testid="add-product-button"
+            onClick={() => setShowAddForm(true)}
+          >
+            + Add Product
+          </button>
+        </div>
         <section className="controls" aria-label="Product filters">
           <SearchBar value={search} onChange={setSearch} />
           <div className="filter-row">
@@ -181,6 +202,15 @@ function Dashboard({ user, onLogout }: { user: string; onLogout: () => void }) {
 
       {selectedProduct && (
         <ProductDetail product={selectedProduct} onClose={() => setSelectedProduct(null)} />
+      )}
+
+      {showAddForm && (
+        <AddProductForm
+          categories={categories}
+          nextId={nextProductId}
+          onAdd={handleAddProduct}
+          onClose={() => setShowAddForm(false)}
+        />
       )}
     </div>
   );
